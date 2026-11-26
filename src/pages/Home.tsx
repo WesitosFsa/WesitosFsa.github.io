@@ -303,7 +303,7 @@ export function Home() {
                             href="https://github.com/WesitosFsa"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-8 h-8 rounded-lg flex items-center justify-center bg-[#0F211B] border border-white/20 hover:border-[#10B981] hover:scale-110 transition-all shadow-sm"
+                            className="w-8 h-8 rounded-lg flex items-center justify-center bg-white/95 hover:bg-white hover:scale-110 transition-all shadow-sm"
                             aria-label="GitHub"
                           >
                             <img src="/github.svg" alt="GitHub" className="w-4 h-4" />
@@ -553,7 +553,7 @@ export function Home() {
                     rel="noopener noreferrer"
                     className="group flex items-center gap-3 p-4 rounded-xl bg-[#0F211B] border border-[#1E352C] hover:border-[#10B981]/80 transition-all duration-200 hover:-translate-y-0.5"
                   >
-                    <div className="w-9 h-9 rounded-lg bg-[#07120E] border border-white/15 flex items-center justify-center shrink-0">
+                    <div className="w-9 h-9 rounded-lg bg-white flex items-center justify-center shrink-0">
                       <img src="/github.svg" alt="GitHub" className="w-5 h-5" />
                     </div>
                     <div className="min-w-0 flex-1">
